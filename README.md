@@ -129,8 +129,8 @@ Frontend Engineer • ReactJS • Next.js • TypeScript
 ## 📫 Contact
 
 * 📧 **Email:** [conghau1132000@gmail.com](mailto:conghau1132000@gmail.com)
-* 💼 **LinkedIn:** *[(Your LinkedIn URL)](https://www.linkedin.com/in/cong-hau-nguyen-8815a1242/)*
-* 🌐 **Portfolio:** *(Your Portfolio URL)*
+* 💼 **LinkedIn:** *[https://www.linkedin.com/in/cong-hau-nguyen-8815a1242/](https://www.linkedin.com/in/cong-hau-nguyen-8815a1242/)*
+* 🌐 **Portfolio:** *[https://conghau113.github.io/react-portfolio/](https://conghau113.github.io/react-portfolio/)*
 
 ---
 
